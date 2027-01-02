@@ -27,12 +27,15 @@ const filterRoutes =
 
 const filterLabels = ({ label }: RouteProps) => !!label;
 
-const Button = ({ active, name, path }: ButtonProps) => {
+const Button = ({ active, name, path, isAuthenticated }: ButtonProps) => {
+  const isDisabled = !isAuthenticated || active;
+  const title = !isAuthenticated && path !== "/" ? "Sign in to access" : "";
   return (
     <Link
       to={path}
-      className={`nav-link${active ? " disabled" : ""}`}
-      aria-disabled={active}
+      className={`nav-link${isDisabled ? " disabled" : ""}`}
+      aria-disabled={isDisabled}
+      title={title}
     >
       {name}
     </Link>
