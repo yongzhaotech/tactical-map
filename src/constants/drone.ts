@@ -36,7 +36,7 @@ export const GEOFENCE_POLYGON = [
   ],
 ];
 
-export const MAX_TRAIL_POINTS = 75; // ~4 seconds of history at 20Hz so trails extend past the tail
+export const MAX_TRAIL_POINTS = 75; // ~4 seconds of history at 50Hz so trails extend past the tail
 export const TRAIL_ACTIVE: RgbaColor = [59, 130, 246, 200];
 export const TRAIL_STALE: RgbaColor = [100, 116, 139, 140];
 export const DRONE_SELECTED: RgbaColor = [0, 0, 255, 255]; // Bright blue highlight
